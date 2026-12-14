@@ -26,6 +26,13 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 nav { margin: 24px 0 0; font-size: 14px; }
 nav a { margin-right: 14px; display: inline-block; padding: 6px 0; }
 footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -49,9 +56,9 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
 <h3>멤버십이 만료되면 메모가 사라지나요?</h3>
 <p>아니요. 기존 메모와 목록은 모두 보존되며 계속 읽고, 편집하고, 떼어 낼 수 있습니다. 다만 벽에 걸린 항목이 3장을 넘게 되는 새로 만들기, 가져오기, 다시 걸기 또는 떼어 내기 실행 취소는 할 수 없고, 잠금 화면 배경화면과 긴 이미지는 기본 테마(따뜻한 나무)로만 만들 수 있으며 ‘SoYiNote’ 표시가 들어갑니다. 벽은 기본 테마(클래식 우드)로 돌아갑니다. 선택했던 벽 테마는 보존되며, 멤버십에 다시 가입하면 다시 적용됩니다.</p>
 <h3>휴대폰을 바꾸면 메모는 그대로 있나요?</h3>
-<p>본 앱에는 클라우드 동기화가 없으며, 메모는 기기에만 저장됩니다. 휴대폰을 바꿀 때 iPhone의 ‘빠른 시작’으로 데이터를 이전하거나 iCloud 백업에서 복원하면 일반적으로 시스템이 앱 데이터도 함께 옮겨 주지만, 구체적인 사항은 Apple의 이전 규칙에 따릅니다. 멤버십 자격은 새 기기에서 ‘구입 복원’을 탭하면 이용할 수 있습니다.</p>
+<p>메모장은 기기에 저장되며 클라우드 동기화는 제공되지 않습니다. 페어링된 Apple Watch와 iPhone 간에 벽의 내용을 로컬로 동기화할 수 있지만, 시계의 캐시에 저장된 사본으로 메모장을 복원할 수는 없습니다. 휴대폰을 바꿀 때 iPhone의 ‘빠른 시작’으로 데이터를 이전하거나 iCloud 백업에서 복원하면 일반적으로 시스템이 앱 데이터도 함께 옮겨 주지만, 구체적인 사항은 Apple의 이전 규칙에 따릅니다. 멤버십 자격은 새 기기에서 ‘구입 복원’을 탭하면 이용할 수 있습니다.</p>
 <h3>내 데이터를 삭제하려면 어떻게 하나요?</h3>
-<p>메모를 떼어 낸 후 ‘떼어 냄’에서 파쇄기에 넣으면 영구 삭제됩니다. 본 앱을 삭제하면 기기에 있는 모든 콘텐츠가 지워지며, 삭제한 후에는 복구할 수 없습니다. 본 앱은 어떠한 개인정보도 수집하지 않으며, 운영자는 이용자의 데이터 사본을 보유하지 않습니다.</p>
+<p>메모를 떼어 낸 후 ‘떼어 냄’에서 파쇄기에 넣으면 메모장에서 영구 삭제됩니다. 본 앱을 삭제하면 해당 기기에서 메모장이 삭제됩니다. 위젯과 Apple Watch에는 다음 업데이트 전까지 이전 내용이 표시될 수 있습니다. 본 앱은 어떠한 개인정보도 수집하지 않습니다. 운영자는 데이터 사본을 보유하지 않으므로 데이터를 복구해 드릴 수 없습니다.</p>
 </section>
 <nav><a href="privacy.html">개인정보 처리방침</a> <a href="terms.html">멤버십 서비스 약관 및 이용약관</a> <a href="support.html">도움말 및 문의</a></nav>
 <nav><a href="../support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../en/support.html" hreflang="en" lang="en">English</a> <a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a> <a href="../es/support.html" hreflang="es" lang="es">Español</a></nav>

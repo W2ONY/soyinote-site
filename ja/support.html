@@ -26,6 +26,13 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 nav { margin: 24px 0 0; font-size: 14px; }
 nav a { margin-right: 14px; display: inline-block; padding: 6px 0; }
 footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -49,9 +56,9 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
 <h3>メンバーシップの期限が切れると、メモは消えますか？</h3>
 <p>いいえ。既存のメモとリストはすべて保持され、引き続き閲覧、編集、取り外しができます。ただし、壁に掛かる枚数が3枚を超えることになる新規作成・インポート・壁に戻す操作・取り外しの取り消しはできなくなり、ロック画面の壁紙と縦長画像はデフォルトテーマ（ウォームウッド）でのみ作成でき、「SoYiNote」の表示が入ります。また、壁はデフォルトテーマ（クラシックウッド）に戻ります。選択していた壁のテーマは保持され、メンバーシップに再登録すると元に戻ります。</p>
 <h3>機種変更後もメモは残りますか？</h3>
-<p>本Appにはクラウド同期がなく、メモはデバイス上にのみ保存されます。機種変更の際は、iPhoneの「クイックスタート」で移行するか、iCloudバックアップから復元すると、通常はAppのデータも一緒に移行されます。詳細はAppleのデータ移行の規定によります。メンバーシップの資格は、新しいデバイスで「購入を復元」をタップすれば引き続き利用できます。</p>
+<p>メモ帳はデバイス上に保存され、クラウド同期はありません。ペアリング済みのApple WatchとiPhoneの間で壁の内容をローカルで同期できますが、Apple Watchにキャッシュされたコピーからメモ帳を復元することはできません。機種変更の際は、iPhoneの「クイックスタート」で移行するか、iCloudバックアップから復元すると、通常はAppのデータも一緒に移行されます。詳細はAppleのデータ移行の規定によります。メンバーシップの資格は、新しいデバイスで「購入を復元」をタップすれば引き続き利用できます。</p>
 <h3>データを削除するには？</h3>
-<p>メモを取り外したあと、「取り外し済み」でシュレッダーにかけると完全に削除されます。本Appを削除するとデバイス上のすべてのコンテンツが消去され、削除後に復元することはできません。本Appは個人情報を一切収集しておらず、当方はユーザのデータのコピーを保有していません。</p>
+<p>メモを取り外したあと、「取り外し済み」でシュレッダーにかけると、メモ帳から完全に削除されます。本Appを削除すると、そのデバイスからメモ帳が削除されます。ウィジェットやApple Watchには、次の更新まで以前の内容が表示されることがあります。本Appは個人情報を一切収集していません。当方はデータのコピーを保有していないため、データを復元することはできません。</p>
 </section>
 <nav><a href="privacy.html">プライバシーポリシー</a> <a href="terms.html">メンバーシップ規約と利用規約</a> <a href="support.html">ヘルプとお問い合わせ</a></nav>
 <nav><a href="../support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../en/support.html" hreflang="en" lang="en">English</a> <a href="../ko/support.html" hreflang="ko" lang="ko">한국어</a> <a href="../es/support.html" hreflang="es" lang="es">Español</a></nav>

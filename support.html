@@ -26,31 +26,38 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 nav { margin: 24px 0 0; font-size: 14px; }
 nav a { margin-right: 14px; display: inline-block; padding: 6px 0; }
 footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
-<header><div class="inner"><h1>帮助与联系</h1><p>所以便签 SoYiNote</p></div></header>
+<header><div class="inner"><h1>帮助<wbr>与<wbr>联系</h1><p>所以便签 SoYiNote</p></div></header>
 <main>
 <section id="support">
-<h2>联系我们</h2>
+<h2>联系<wbr>我们</h2>
 <ul>
   <li>运营者：王赟曌</li>
   <li>邮箱：wzony123@gmail.com</li>
 </ul>
-<p>我们会在收到后 15 个工作日内回复。你也可以在 App 的“设置 › 反馈”中写下建议，再选择常用的方式发送。</p>
-<h2>常见问题</h2>
-<h3>怎样恢复购买？</h3>
-<p>打开“设置 › 会员”，点页面底部的“恢复购买”，并使用购买时的 Apple 账户。换了新设备，或删除后重新安装本 App 时都可以这样恢复会员。</p>
-<h3>怎样取消自动续费？</h3>
-<p>在 iPhone 的“设置 › 你的名字 › 订阅”中选择所以便签并取消，或在本 App 的“设置 › 会员 › 管理订阅”中操作。请至少在当期或试用期结束 24 小时前取消。</p>
-<h3>怎样申请退款？</h3>
-<p>购买和退款由 Apple 处理。请通过 Apple 的<a href="https://reportaproblem.apple.com">报告问题</a>页面或 Apple 支持申请。</p>
-<h3>会员到期后，便签会不会丢？</h3>
-<p>不会。已有的便签和清单全部保留，可以继续阅读、编辑和摘下。只是会让墙上超过 3 张的新建、导入、恢复或撤销摘下不能进行，锁屏便签和长图只能用默认主题（暖木）并带“所以便签”标识，便签墙回到默认主题（经典木纹）。你选过的便签墙主题会保留，重新开通会员后恢复。</p>
-<h3>换手机以后便签还在吗？</h3>
-<p>本 App 没有云同步，便签只保存在设备上。换手机时，可以用 iPhone 的“快速开始”迁移或从 iCloud 云备份恢复，系统通常会把 App 数据一起带过去，具体以 Apple 的迁移规则为准。会员资格在新设备上点“恢复购买”即可。</p>
-<h3>怎样删除我的数据？</h3>
-<p>把便签摘下后，在“已取下”中放进碎纸机即可永久删除。删除本 App 会清除设备上的全部内容，删除后无法恢复。本 App 不收集任何个人信息，我们没有你的数据副本。</p>
+<p>我们会在收到后<span class="nb">15个工作日</span>内回复。你也可以在App的“设置 › 反馈”中写下建议，再选择常用的方式发送。</p>
+<h2>常<wbr>见<wbr>问题</h2>
+<h3>怎样<wbr>恢复<wbr>购买？</h3>
+<p>打开“设置 › 会员”，点页面底部的“恢复购买”，并使用购买时的Apple账户。换了新设备，或删除后重新安装本App时都可以这样恢复会员。</p>
+<h3>怎样<wbr>取消<wbr>自<wbr>动续费？</h3>
+<p>在iPhone的“设置 › 你的名字 › 订阅”中选择所以便签并取消，或在本App的“设置 › 会员 › 管理订阅”中操作。请至少在当期或试用期结束<span class="nb">24小时</span>前取消。</p>
+<h3>怎样<wbr>申请<wbr>退款？</h3>
+<p>购买和退款由Apple处理。请通过Apple的<a href="https://reportaproblem.apple.com">报告问题</a>页面或Apple支持申请。</p>
+<h3>会员<wbr>到<wbr>期<wbr>后，<wbr>便<wbr>签会<wbr>不<wbr>会<wbr>丢？</h3>
+<p>不会。已有的便签和清单全部保留，可以继续阅读、编辑和摘下。只是会让墙上超过<span class="nb">3张</span>的新建、导入、恢复或撤销摘下不能进行，锁屏便签和长图只能用默认主题（暖木）并带“所以便签”标识，便签墙回到默认主题（经典木纹）。你选过的便签墙主题会保留，重新开通会员后恢复。</p>
+<h3>换<wbr>手机<wbr>以后<wbr>便签<wbr>还<wbr>在<wbr>吗？</h3>
+<p>便签本保存在本机，没有云同步。配对的Apple Watch可以与iPhone在本地同步便签墙，但无法用手表缓存的副本恢复便签本。换手机时，可以用iPhone的“快速开始”迁移或从iCloud云备份恢复，系统通常会把App数据一起带过去，具体以Apple的迁移规则为准。会员资格在新设备上点“恢复购买”即可。</p>
+<h3>怎样<wbr>删除<wbr>我<wbr>的<wbr>数据？</h3>
+<p>把便签摘下后，在“已取下”中放进碎纸机即可从便签本中永久删除。删除本App会清除本机的便签本。小组件和Apple Watch在更新前可能仍显示之前的内容。本App不收集任何个人信息，我们没有你的数据副本，无法替你恢复。</p>
 </section>
 <nav><a href="privacy.html">隐私政策</a> <a href="terms.html">会员服务协议与使用条款</a> <a href="support.html">帮助与联系</a></nav>
 <nav><a href="zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="en/support.html" hreflang="en" lang="en">English</a> <a href="ja/support.html" hreflang="ja" lang="ja">日本語</a> <a href="ko/support.html" hreflang="ko" lang="ko">한국어</a> <a href="es/support.html" hreflang="es" lang="es">Español</a></nav>

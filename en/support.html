@@ -26,6 +26,13 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 nav { margin: 24px 0 0; font-size: 14px; }
 nav a { margin-right: 14px; display: inline-block; padding: 6px 0; }
 footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -38,20 +45,20 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
   <li>Operator: Wang Yunzhao</li>
   <li>Email: wzony123@gmail.com</li>
 </ul>
-<p>We will reply within 15 business days of receiving your message. You can also write your suggestions in Settings › Feedback in the App, then send them in whatever way you prefer.</p>
+<p>We will reply within 15&nbsp;business days of receiving your message. You can also write your suggestions in Settings › Feedback in the App, then send them in whatever way you prefer.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>How do I restore my purchases?</h3>
 <p>Open Settings › Membership, tap Restore Purchases at the bottom of the page, and use the Apple Account you made the purchase with. You can restore your membership this way on a new device, or after deleting and reinstalling the App.</p>
 <h3>How do I cancel auto-renewal?</h3>
-<p>On your iPhone, go to Settings › [your name] › Subscriptions, choose SoYiNote, and cancel; or in the App, go to Settings › Membership › Manage Subscription. Cancel at least 24 hours before the end of the current period or trial.</p>
+<p>On your iPhone, go to Settings › [your name] › Subscriptions, choose SoYiNote, and cancel; or in the App, go to Settings › Membership › Manage Subscription. Cancel at least 24&nbsp;hours before the end of the current period or trial.</p>
 <h3>How do I request a refund?</h3>
 <p>Purchases and refunds are handled by Apple. Request a refund through Apple’s <a href="https://reportaproblem.apple.com">Report a Problem</a> page or Apple Support.</p>
 <h3>Will I lose my notes when my membership ends?</h3>
 <p>No. All of your existing notes and lists are kept, and you can still read, edit, and take them down. The only changes: you can’t create, import, put back, or undo a take-down when it would bring the notes and lists on the wall to more than 3; Lock Screen wallpapers and long images can use only the default theme (Warm Wood) and include the “SoYiNote” watermark; and the wall returns to the default theme (Classic Wood). The wall theme you chose is kept, and it comes back when you become a member again.</p>
 <h3>Will my notes still be there after I switch phones?</h3>
-<p>The App has no cloud sync, and your notes are stored only on your device. When you switch phones, you can transfer your data with Quick Start on iPhone or restore from an iCloud Backup; the system usually brings app data along, subject to Apple’s transfer rules. To get your membership on the new device, just tap Restore Purchases.</p>
+<p>Your notebook is stored locally. The App has no cloud sync. Your paired Apple Watch can sync the wall locally with your iPhone, but you cannot restore your notebook from the copy cached on your watch. When you switch phones, you can transfer your data with Quick Start on iPhone or restore from an iCloud Backup. The system usually brings app data along, subject to Apple’s transfer rules. To get your membership on the new device, just tap Restore Purchases.</p>
 <h3>How do I delete my data?</h3>
-<p>After you take a note down, put it in the shredder in Taken Down to delete it permanently. Deleting the App removes all of its content from your device, and it cannot be recovered. The App does not collect any personal information, and we do not have a copy of your data.</p>
+<p>After you take a note down, put it in the shredder in Taken Down to delete it permanently from your notebook. Deleting the App removes the notebook from that device. Widgets and Apple Watch may still show earlier content until they refresh. The App does not collect any personal information. We do not have a copy of your data and cannot recover it for you.</p>
 </section>
 <nav><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Membership Agreement and Terms of Use</a> <a href="support.html">Help &amp; Contact</a></nav>
 <nav><a href="../support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a> <a href="../ko/support.html" hreflang="ko" lang="ko">한국어</a> <a href="../es/support.html" hreflang="es" lang="es">Español</a></nav>

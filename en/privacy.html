@@ -26,6 +26,13 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 nav { margin: 24px 0 0; font-size: 14px; }
 nav a { margin-right: 14px; display: inline-block; padding: 6px 0; }
 footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -33,10 +40,10 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
 <main>
 <section id="privacy">
 <p>This translation is provided for convenience only. If it differs from the Simplified Chinese version, the Simplified Chinese version prevails.</p>
-<p>Last updated: November 10, 2026 · Effective: November 10, 2026</p>
+<p>Last updated: December 14, 2026 · Effective: December 14, 2026</p>
 <p>SoYiNote (the “App”) is developed and operated by Wang Yunzhao (“we” or “us”). This policy explains how the App handles your information.</p>
 <h2>Summary</h2>
-<p><strong>The App does not collect or upload any of your personal information.</strong> The notes, lists, and settings you create are stored only on your device. We cannot see them, and we have no way to access them.</p>
+<p><strong>The App does not collect or upload any of your personal information.</strong> Your notes, lists, and settings are stored on your own devices. We cannot see or access them.</p>
 <p>The App has no accounts and no servers of our own, and it does not include any third-party SDKs (including analytics, advertising, crash reporting, and push notifications).</p>
 <h2>Information We Do Not Collect</h2>
 <p>The App does not collect or upload any of the following information, and does not share it with any third party:</p>
@@ -49,26 +56,33 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
   <li>Payment information, such as card numbers, your Apple Account password, and your billing address</li>
 </ul>
 <h2>Where Your Data Is Stored</h2>
-<p>Everything you create is stored only in the App’s storage on this device. It is not synced to the cloud or to other devices.</p>
+<p>The App stores your notebook and a copy of any photo you choose as the background of a Lock Screen wallpaper in its own storage on your iPhone or iPad. The App does not sync your notebook to the cloud or between iPhones or iPads.</p>
+<ul>
+  <li><strong>Apple Watch</strong> —&nbsp;If the App is installed on your paired Apple Watch, your iPhone uses the system’s WatchConnectivity framework to send the watch a condensed copy of the wall locally. It includes categories, note text, list items, and reminder status. Your watch caches the last copy it received and sends changes you make on the watch back to your iPhone to be saved. The App does not use a server or iCloud to sync this data.</li>
+  <li><strong>Widgets and Live Activities</strong> —&nbsp;The App saves a condensed copy of the wall in local storage it shares with its extensions (an App Group). Widgets have read-only access to this copy. Notes and lists may appear on your Home Screen, Lock Screen, or Dynamic Island.</li>
+  <li><strong>Text and images you share with the App</strong> —&nbsp;The share extension temporarily stores the content you choose in an inbox in that same shared storage. The App reads text in images and identifies codes on your device, then tries to delete the temporary files from the inbox. Files awaiting processing may remain there until you next open the App. Codes the App recognizes may be saved to a list and shown on the Lock Screen or Dynamic Island.</li>
+</ul>
 <p>The App also stores a few settings on your device, such as Dark Mode, your theme, and a local record of your membership status (used to show your membership status when the App Store temporarily cannot be reached). This information also never leaves your device.</p>
 <p>If you have turned on iCloud Backup or backups to a computer on your device, the system may include the App’s data in your backups under Apple’s rules. You control this in your device settings, and we cannot access these backups.</p>
 <h2>System Permissions</h2>
 <p>The App asks for a permission only when you tap the feature that needs it, never at launch:</p>
 <ul>
-  <li><strong>Photos (Add Photos Only)</strong>: When you tap Save to Photos, the App saves the long image or Lock Screen wallpaper it generated to your photo library. The App does not read the photos in your library.</li>
-  <li><strong>Reminders</strong>: When you choose to load your reminders in Import, the App reads list names, reminder text, and completion status so that you can choose which ones to copy as lists. What it reads is used only on this device, and the App never changes your reminders in the Reminders app.</li>
+  <li><strong>Photos (Add Photos Only)</strong>: When you tap Save to Photos, the App saves the long image or Lock Screen wallpaper it generated to your photo library. The App does not ask for permission to read your photo library and cannot browse the photos in it.</li>
+  <li><strong>Background photo (no permission needed)</strong>: When you choose one of your own photos as the background of a Lock Screen wallpaper, you pick it in the system photo picker, and the App receives only the photo you select. The App keeps a copy of it on this device to generate the wallpaper. The photo is never uploaded, and you can change or remove it at any time in Adjust Photo.</li>
+  <li><strong>Reminders</strong>: When you choose to load your reminders in Import, the App reads list names, reminder text, and completion status so that you can choose which ones to copy as lists. The App never changes your reminders in the Reminders app. Imported lists are stored and synced like other lists.</li>
 </ul>
 <p>You can turn off these permissions at any time in your device’s Settings app. The App’s other features keep working as usual.</p>
 <h2>Membership Purchases</h2>
 <p>Purchases, charges, renewals, cancellations, and refunds of memberships are all handled by Apple through the App Store. We never receive your card information, Apple Account password, or billing address. The App only reads, on your device, the purchase records that Apple provides, to determine whether to enable membership features.</p>
+<p>SoYiMemo is our other app, and Lifetime Membership works in both. Once the App confirms that you bought Lifetime Membership in it, it saves a record in your device’s keychain that contains only the product identifier and the date it was confirmed, so that SoYiMemo can read it; the App also reads the same kind of record saved by SoYiMemo. With iCloud Keychain turned on, Apple syncs this record to your other devices. It contains no name, Apple Account, or note content, and we never receive it. If Lifetime Membership is refunded, the record is removed.</p>
 <p>When prices and membership status are checked, the system’s App Store service communicates with Apple, and Apple handles that information under its own privacy policy.</p>
 <h2>Feedback</h2>
-<p>In Settings › Feedback, the text you write, together with the App’s version number and your iOS version, is passed to the system share sheet, and you choose which app to use and whom to send it to. The App never sends anything automatically.</p>
+<p>In Settings › Feedback, the text you write, together with the App’s version number and your iOS version, is passed to the system share sheet, and you choose which app to use and whom to send it to. The App never sends feedback automatically.</p>
 <h2>How You Can Manage Your Information</h2>
-<p>All of your data is on your device, so you can directly:</p>
+<p>You can manage your data directly on your devices.</p>
 <ul>
   <li><strong>View and edit</strong>: Open any note or list in the App.</li>
-  <li><strong>Delete</strong>: After you take a note down, put it in the shredder in Taken Down to delete it permanently. Deleting the App removes all of its content from your device. Deleted content cannot be recovered, and we do not have a copy.</li>
+  <li><strong>Delete</strong> —&nbsp;After you take a note down, put it in the shredder in Taken Down to delete it permanently from your notebook. Deleting the App removes the notebook from that device. Widgets and Apple Watch may still show earlier content until they refresh. We do not have a copy and cannot recover it for you.</li>
   <li><strong>Withdraw permissions</strong>: Turn off the Photos or Reminders permission in your device’s Settings app.</li>
   <li><strong>Export</strong>: Save or send your content as a long image or Lock Screen wallpaper, or with the share feature.</li>
 </ul>
@@ -82,7 +96,7 @@ footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
   <li>Operator: Wang Yunzhao</li>
   <li>Email: wzony123@gmail.com</li>
 </ul>
-<p>We will reply within 15 business days of receiving your message.</p>
+<p>We will reply within 15&nbsp;business days of receiving your message.</p>
 </section>
 <nav><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Membership Agreement and Terms of Use</a> <a href="support.html">Help &amp; Contact</a></nav>
 <nav><a href="../privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../ja/privacy.html" hreflang="ja" lang="ja">日本語</a> <a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a> <a href="../es/privacy.html" hreflang="es" lang="es">Español</a></nav>
