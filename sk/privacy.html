@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoYiNote · Zásady ochrany súkromia</title>
+<style>
+:root { --serif: "Noto Serif", Georgia, serif; }
+:root { color-scheme: light dark; --paper: #fbf8ed; --panel: #f5efe1; --ink: #694a35; --muted: #7f654c; --rule: rgba(188,168,136,.5); --bar: #76604f; --bar-ink: #fff8e9; }
+@media (prefers-color-scheme: dark) { :root { --paper: #2d302d; --panel: #343730; --ink: #e1d6c2; --muted: #b9b09c; --rule: rgba(101,96,78,.6); } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.75 var(--serif); -webkit-text-size-adjust: 100%; }
+header { background: var(--bar); color: var(--bar-ink); padding: 18px 16px; }
+header .inner, main, footer { max-width: 680px; margin: 0 auto; }
+header h1 { margin: 0; font-size: 21px; font-weight: 600; letter-spacing: .04em; }
+header p { margin: 2px 0 0; font-size: 13px; opacity: .85; }
+main { padding: 8px 16px 32px; }
+section + section { margin-top: 28px; border-top: 1px solid var(--rule); }
+h2 { font-size: 19px; margin: 28px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+h4 { font-size: 16px; margin: 18px 0 4px; }
+p { margin: 8px 0; }
+ul { margin: 6px 0 10px; padding-inline-start: 1.3em; }
+li { margin: 4px 0; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+nav { margin: 24px 0 0; font-size: 14px; }
+nav a { margin-inline-end: 14px; display: inline-block; padding: 6px 0; }
+footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header><div class="inner"><h1>Zásady ochrany súkromia</h1><p>SoYiNote</p></div></header>
+<main>
+<section id="privacy">
+<p>Tento preklad slúži len na uľahčenie orientácie. Ak sa líši od verzie v zjednodušenej čínštine, rozhodujúca je verzia v zjednodušenej čínštine.</p>
+<p>Posledná aktualizácia: 14. decembra 2026 · Účinnosť od: 14. decembra 2026</p>
+<p>Aplikáciu SoYiNote (ďalej len „aplikácia“) vyvíja a prevádzkuje Wang Yunzhao (ďalej len „my“). Tieto zásady vysvetľujú, ako aplikácia zaobchádza s vašimi informáciami.</p>
+<h2>Zhrnutie</h2>
+<p><strong>Aplikácia nezhromažďuje ani neodovzdáva žiadne vaše osobné údaje.</strong> Vaše poznámky, zoznamy a nastavenia sú uložené vo vašich vlastných zariadeniach. Nemáme k nim prístup a nevidíme ich.</p>
+<p>Aplikácia nemá účty ani vlastné servery a neobsahuje žiadne SDK tretích strán (vrátane analytiky, reklamy, hlásenia pádov a push notifikácií).</p>
+<h2>Informácie, ktoré nezhromažďujeme</h2>
+<p>Aplikácia nezhromažďuje ani neodovzdáva žiadne z nasledujúcich informácií a nezdieľa ich so žiadnou treťou stranou:</p>
+<ul>
+  <li>Poznámky, zoznamy, nadpisy, kategórie, dátumy a text päty, ktoré napíšete</li>
+  <li>Údaje o totožnosti a kontaktné údaje, ako je vaše meno, telefónne číslo, e-mailová adresa a kontakty</li>
+  <li>Údaje vo vašom zariadení, ako je vaša poloha, fotky vo vašej knižnici fotiek a obsah vašich pripomienok</li>
+  <li>Identifikátory zariadenia, reklamné identifikátory a IP adresy</li>
+  <li>Záznamy o používaní, záznamy aktivity, záznamy o pádoch a analytické údaje</li>
+  <li>Platobné údaje, ako sú čísla kariet, heslo k vášmu Apple účtu a fakturačná adresa</li>
+</ul>
+<h2>Kde sú vaše údaje uložené</h2>
+<p>Aplikácia ukladá váš zápisník a kópiu každej fotky, ktorú si vyberiete ako pozadie tapety zamknutej obrazovky, do vlastného úložiska vo vašom iPhone alebo iPade. Aplikácia nesynchronizuje váš zápisník do cloudu ani medzi iPhonmi či iPadmi.</p>
+<ul>
+  <li><strong>Apple Watch</strong> – Ak je aplikácia nainštalovaná v spárovaných hodinkách Apple Watch, váš iPhone im prostredníctvom systémového rámca WatchConnectivity lokálne posiela zhustenú kópiu steny. Obsahuje kategórie, text poznámok, položky zoznamov a stav pripomienok. Hodinky si uchovávajú poslednú prijatú kópiu a zmeny, ktoré v nich urobíte, posielajú späť do iPhonu na uloženie. Aplikácia na synchronizáciu týchto údajov nepoužíva server ani iCloud.</li>
+  <li><strong>Widgety a Živé aktivity</strong> – Aplikácia ukladá zhustenú kópiu steny do lokálneho úložiska, ktoré zdieľa so svojimi rozšíreniami (App Group). Widgety majú k tejto kópii prístup len na čítanie. Poznámky a zoznamy sa môžu zobrazovať na ploche, na zamknutej obrazovke alebo v Dynamic Island.</li>
+  <li><strong>Text a obrázky, ktoré s aplikáciou zdieľate</strong> – Rozšírenie na zdieľanie dočasne ukladá vybraný obsah do schránky v tom istom zdieľanom úložisku. Aplikácia priamo v zariadení rozpozná text na obrázkoch a identifikuje kódy a potom sa pokúsi dočasné súbory zo schránky vymazať. Súbory čakajúce na spracovanie tam môžu zostať až do najbližšieho otvorenia aplikácie. Kódy, ktoré aplikácia rozpozná, sa môžu uložiť do zoznamu a zobraziť na zamknutej obrazovke alebo v Dynamic Island.</li>
+</ul>
+<p>Aplikácia vo vašom zariadení ukladá aj niekoľko nastavení, napríklad Tmavý režim, vašu tému a lokálny záznam o stave členstva (používa sa na zobrazenie stavu členstva, keď App Store dočasne nie je dostupný). Ani tieto informácie nikdy neopúšťajú vaše zariadenie.</p>
+<p>Ak máte v zariadení zapnutú Zálohu na iCloude alebo zálohovanie do počítača, systém môže podľa pravidiel spoločnosti Apple zahrnúť údaje aplikácie do záloh. Toto nastavujete v nastaveniach zariadenia a my k týmto zálohám nemáme prístup.</p>
+<h2>Systémové povolenia</h2>
+<p>Aplikácia žiada o povolenie až vtedy, keď klepnete na funkciu, ktorá ho potrebuje, nikdy nie pri spustení:</p>
+<ul>
+  <li><strong>Fotky (len pridávanie fotiek)</strong>: Keď klepnete na Uložiť do Fotiek, aplikácia uloží vytvorený dlhý obrázok alebo tapetu zamknutej obrazovky do vašej knižnice fotiek. Aplikácia nežiada o povolenie čítať vašu knižnicu fotiek a nemôže v nej prezerať fotky.</li>
+  <li><strong>Fotka na pozadie (bez povolenia)</strong>: Keď si ako pozadie tapety zamknutej obrazovky vyberiete vlastnú fotku, vyberiete ju v systémovom výbere fotiek a aplikácia dostane len fotku, ktorú zvolíte. Aplikácia si jej kópiu uchováva v tomto zariadení, aby mohla tapetu vytvoriť. Fotka sa nikdy neodovzdáva a v časti Upraviť fotku ju môžete kedykoľvek zmeniť alebo odstrániť.</li>
+  <li><strong>Pripomienky</strong>: Keď sa v časti Import rozhodnete načítať svoje pripomienky, aplikácia prečíta názvy zoznamov, text pripomienok a stav dokončenia, aby ste si mohli vybrať, ktoré skopírovať ako zoznamy. Aplikácia nikdy nemení vaše pripomienky v aplikácii Pripomienky. Importované zoznamy sa ukladajú a synchronizujú ako ostatné zoznamy.</li>
+</ul>
+<p>Tieto povolenia môžete kedykoľvek vypnúť v aplikácii Nastavenia vo svojom zariadení. Ostatné funkcie aplikácie budú naďalej fungovať ako zvyčajne.</p>
+<h2>Nákupy členstva</h2>
+<p>Nákupy, platby, obnovenia, zrušenia a vrátenia peňazí za členstvo vybavuje spoločnosť Apple prostredníctvom App Store. Nikdy nedostávame údaje o vašej karte, heslo k vášmu Apple účtu ani fakturačnú adresu. Aplikácia vo vašom zariadení iba číta záznamy o nákupoch, ktoré poskytuje Apple, aby určila, či má sprístupniť funkcie členstva.</p>
+<p>SoYiMemo je naša ďalšia aplikácia a Doživotné členstvo funguje v oboch. Keď aplikácia potvrdí, že ste si v nej kúpili Doživotné členstvo, uloží do kľúčenky vo vašom zariadení záznam, ktorý obsahuje len identifikátor produktu a dátum potvrdenia, aby ho mohla prečítať aplikácia SoYiMemo; aplikácia tiež číta rovnaký druh záznamu uložený aplikáciou SoYiMemo. Ak máte zapnutú Kľúčenku na iCloude, Apple tento záznam synchronizuje do vašich ďalších zariadení. Neobsahuje žiadne meno, Apple účet ani obsah poznámok a my ho nikdy nedostávame. Ak sa za Doživotné členstvo vrátia peniaze, záznam sa odstráni.</p>
+<p>Pri overovaní cien a stavu členstva komunikuje systémová služba App Store so spoločnosťou Apple, ktorá s týmito informáciami zaobchádza podľa vlastných zásad ochrany súkromia.</p>
+<h2>Spätná väzba</h2>
+<p>V časti Nastavenia › Spätná väzba sa text, ktorý napíšete, spolu s číslom verzie aplikácie a vašou verziou iOS odovzdá systémovému hárku zdieľania a vy si vyberiete, ktorou aplikáciou a komu ho pošlete. Aplikácia nikdy neposiela spätnú väzbu automaticky.</p>
+<h2>Ako môžete spravovať svoje informácie</h2>
+<p>Svoje údaje môžete spravovať priamo vo svojich zariadeniach.</p>
+<ul>
+  <li><strong>Zobrazenie a úpravy</strong>: Otvorte v aplikácii ktorúkoľvek poznámku alebo zoznam.</li>
+  <li><strong>Vymazanie</strong> – Keď poznámku zvesíte, vložte ju v časti Zvesené do skartovačky, čím ju natrvalo vymažete zo zápisníka. Vymazaním aplikácie sa zápisník z daného zariadenia odstráni. Widgety a Apple Watch môžu až do obnovenia zobrazovať predchádzajúci obsah. Nemáme kópiu a nemôžeme vám ho obnoviť.</li>
+  <li><strong>Odvolanie povolení</strong>: Vypnite povolenie pre Fotky alebo Pripomienky v aplikácii Nastavenia vo svojom zariadení.</li>
+  <li><strong>Export</strong>: Uložte alebo pošlite svoj obsah ako dlhý obrázok alebo tapetu zamknutej obrazovky, prípadne pomocou funkcie zdieľania.</li>
+</ul>
+<h2>Maloletí</h2>
+<p>Aplikácia nie je určená pre deti a nezhromažďuje osobné údaje nikoho. Maloletí by mali mať pred kúpou členstva súhlas rodiča alebo zákonného zástupcu.</p>
+<h2>Zmeny týchto zásad</h2>
+<p>Ak sa tieto zásady zmenia, aktualizujeme dátum na tejto stránke a novú verziu zobrazíme na stránke Zásady ochrany súkromia v aplikácii. Ak by sme v budúcnosti potrebovali zhromažďovať akékoľvek informácie, samostatne vás o tom informujeme a pred ich zhromaždením vás požiadame o súhlas.</p>
+<h2>Kontaktujte nás</h2>
+<p>Ak máte akékoľvek otázky, pripomienky alebo sťažnosti týkajúce sa týchto zásad alebo ochrany vašich osobných údajov, kontaktujte:</p>
+<ul>
+  <li>Prevádzkovateľ: Wang Yunzhao</li>
+  <li>E-mail: wzony123@gmail.com</li>
+</ul>
+<p>Odpovieme do 15&nbsp;pracovných dní od prijatia vašej správy.</p>
+</section>
+<nav><a href="privacy.html">Zásady ochrany súkromia</a> <a href="terms.html">Zmluva o členstve a Podmienky používania</a> <a href="support.html">Pomoc a kontakt</a></nav>
+<nav><a href="../privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../en/privacy.html" hreflang="en" lang="en">English</a> <a href="../ja/privacy.html" hreflang="ja" lang="ja">日本語</a> <a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a> <a href="../es/privacy.html" hreflang="es" lang="es">Español</a> <a href="../id/privacy.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="../da/privacy.html" hreflang="da" lang="da">Dansk</a> <a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a> <a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a> <a href="../hr/privacy.html" hreflang="hr" lang="hr">Hrvatski</a> <a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a> <a href="../hu/privacy.html" hreflang="hu" lang="hu">Magyar</a> <a href="../nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a> <a href="../nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a> <a href="../pl/privacy.html" hreflang="pl" lang="pl">Polski</a> <a href="../pt-BR/privacy.html" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="../ro/privacy.html" hreflang="ro" lang="ro">Română</a> <a href="../fi/privacy.html" hreflang="fi" lang="fi">Suomi</a> <a href="../sv/privacy.html" hreflang="sv" lang="sv">Svenska</a> <a href="../vi/privacy.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="../tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a> <a href="../cs/privacy.html" hreflang="cs" lang="cs">Čeština</a> <a href="../el/privacy.html" hreflang="el" lang="el">Ελληνικά</a> <a href="../bg/privacy.html" hreflang="bg" lang="bg">Български</a> <a href="../ru/privacy.html" hreflang="ru" lang="ru">Русский</a> <a href="../uk/privacy.html" hreflang="uk" lang="uk">Українська</a> <a href="../ar/privacy.html" hreflang="ar" lang="ar">العربية</a> <a href="../th/privacy.html" hreflang="th" lang="th">ไทย</a></nav>
+</main>
+<footer>Táto stránka zodpovedá rovnomennej stránke v aplikácii SoYiNote.</footer>
+</body>
+</html>

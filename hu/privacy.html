@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoYiNote · Adatvédelmi szabályzat</title>
+<style>
+:root { --serif: "Noto Serif", Georgia, serif; }
+:root { color-scheme: light dark; --paper: #fbf8ed; --panel: #f5efe1; --ink: #694a35; --muted: #7f654c; --rule: rgba(188,168,136,.5); --bar: #76604f; --bar-ink: #fff8e9; }
+@media (prefers-color-scheme: dark) { :root { --paper: #2d302d; --panel: #343730; --ink: #e1d6c2; --muted: #b9b09c; --rule: rgba(101,96,78,.6); } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.75 var(--serif); -webkit-text-size-adjust: 100%; }
+header { background: var(--bar); color: var(--bar-ink); padding: 18px 16px; }
+header .inner, main, footer { max-width: 680px; margin: 0 auto; }
+header h1 { margin: 0; font-size: 21px; font-weight: 600; letter-spacing: .04em; }
+header p { margin: 2px 0 0; font-size: 13px; opacity: .85; }
+main { padding: 8px 16px 32px; }
+section + section { margin-top: 28px; border-top: 1px solid var(--rule); }
+h2 { font-size: 19px; margin: 28px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+h4 { font-size: 16px; margin: 18px 0 4px; }
+p { margin: 8px 0; }
+ul { margin: 6px 0 10px; padding-inline-start: 1.3em; }
+li { margin: 4px 0; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+nav { margin: 24px 0 0; font-size: 14px; }
+nav a { margin-inline-end: 14px; display: inline-block; padding: 6px 0; }
+footer { padding: 0 16px 40px; font-size: 13px; color: var(--muted); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a { white-space: nowrap; }
+.nb { white-space: nowrap; }
+:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+:lang(zh) p { text-align: justify; max-width: 40em; width: round(down, 100%, 1em); }
+:lang(zh) :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header><div class="inner"><h1>Adatvédelmi szabályzat</h1><p>SoYiNote</p></div></header>
+<main>
+<section id="privacy">
+<p>Ez a fordítás kizárólag tájékoztató célt szolgál. Ha eltér az egyszerűsített kínai nyelvű változattól, az egyszerűsített kínai nyelvű változat az irányadó.</p>
+<p>Utolsó frissítés: 2026. december 14. · Hatályos: 2026. december 14.</p>
+<p>A(z) SoYiNote alkalmazást (a továbbiakban: „Alkalmazás”) a(z) Wang Yunzhao (a továbbiakban: „mi”) fejleszti és üzemelteti. Ez a szabályzat azt ismerteti, hogyan kezeli az Alkalmazás az adataidat.</p>
+<h2>Összefoglalás</h2>
+<p><strong>Az Alkalmazás semmilyen személyes adatodat nem gyűjti és nem tölti fel.</strong> A jegyzeteid, listáid és beállításaid a saját eszközeiden tárolódnak. Mi nem látjuk és nem érjük el őket.</p>
+<p>Az Alkalmazásban nincsenek fiókok, nincsenek saját szervereink, és nem tartalmaz harmadik féltől származó SDK-t (így analitikai, hirdetési, összeomlás-jelentő és push-értesítési SDK-t sem).</p>
+<h2>Adatok, amelyeket nem gyűjtünk</h2>
+<p>Az Alkalmazás az alábbi adatok egyikét sem gyűjti és tölti fel, és harmadik féllel sem osztja meg:</p>
+<ul>
+  <li>Az általad írt jegyzetek, listák, címek, kategóriák, dátumok és lábléc-szövegek</li>
+  <li>Személyazonossági és elérhetőségi adatok, például a neved, a telefonszámod, az e-mail-címed és a névjegyeid</li>
+  <li>Az eszközödön lévő adatok, például a helyzeted, a fotókönyvtáradban lévő fotók és az emlékeztetőid tartalma</li>
+  <li>Eszközazonosítók, hirdetési azonosítók és IP-címek</li>
+  <li>Használati adatok, tevékenységnaplók, összeomlási naplók és analitikai adatok</li>
+  <li>Fizetési adatok, például kártyaszámok, az Apple-fiókod jelszava és a számlázási címed</li>
+</ul>
+<h2>Hol tárolódnak az adataid</h2>
+<p>Az Alkalmazás a jegyzetfüzetedet, valamint a zárolási képernyő háttérképéhez háttérként kiválasztott fotó másolatát az iPhone-odon vagy iPadeden lévő saját tárhelyén tárolja. Az Alkalmazás nem szinkronizálja a jegyzetfüzetedet a felhőbe, sem iPhone-ok vagy iPadek között.</p>
+<ul>
+  <li><strong>Apple Watch</strong> – Ha az Alkalmazás telepítve van a párosított Apple Watchodon, az iPhone a rendszer WatchConnectivity keretrendszerén keresztül helyben elküldi az órának a fal tömörített másolatát. Ez tartalmazza a kategóriákat, a jegyzetek szövegét, a listaelemeket és az emlékeztetők állapotát. Az óra az utoljára kapott másolatot tárolja, és az órán végzett módosításaidat visszaküldi az iPhone-ra mentésre. Az Alkalmazás ezeknek az adatoknak a szinkronizálásához nem használ szervert vagy iCloudot.</li>
+  <li><strong>Widgetek és Élő tevékenységek</strong> – Az Alkalmazás a fal tömörített másolatát a bővítményeivel közösen használt helyi tárhelyre (App Group) menti. A widgetek ezt a másolatot csak olvasni tudják. A jegyzetek és listák megjelenhetnek a Főképernyőn, a zárolási képernyőn vagy a Dynamic Islandben.</li>
+  <li><strong>Az Alkalmazással megosztott szövegek és képek</strong> – A megosztási bővítmény az általad kiválasztott tartalmat ideiglenesen egy beérkezési mappába menti ugyanabban a közös tárhelyben. Az Alkalmazás az eszközödön olvassa fel a képeken lévő szöveget és ismeri fel a kódokat, majd megpróbálja törölni az ideiglenes fájlokat a beérkezési mappából. A feldolgozásra váró fájlok ott maradhatnak, amíg legközelebb meg nem nyitod az Alkalmazást. Az Alkalmazás által felismert kódok listába menthetők, és megjelenhetnek a zárolási képernyőn vagy a Dynamic Islandben.</li>
+</ul>
+<p>Az Alkalmazás néhány beállítást is tárol az eszközödön, például a Sötét módot, a témádat és a tagsági állapotod helyi nyilvántartását (ez arra szolgál, hogy a tagsági állapotod akkor is látható legyen, amikor az App Store átmenetileg nem érhető el). Ezek az adatok sem hagyják el soha az eszközödet.</p>
+<p>Ha az eszközödön bekapcsoltad az iCloud-mentést vagy a számítógépre történő biztonsági mentést, a rendszer az Apple szabályai szerint az Alkalmazás adatait is belefoglalhatja a mentésekbe. Ezt az eszközöd beállításaiban szabályozhatod, és mi nem férünk hozzá ezekhez a mentésekhez.</p>
+<h2>Rendszerengedélyek</h2>
+<p>Az Alkalmazás csak akkor kér engedélyt, amikor az azt igénylő funkcióra koppintasz, indításkor soha:</p>
+<ul>
+  <li><strong>Fotók (Csak fotók hozzáadása)</strong>: Amikor a Mentés a Fotókba lehetőségre koppintasz, az Alkalmazás a fotókönyvtáradba menti az általa létrehozott hosszú képet vagy zárolási képernyős háttérképet. Az Alkalmazás nem kér engedélyt a fotókönyvtárad olvasására, és nem tudja böngészni a benne lévő fotókat.</li>
+  <li><strong>Háttérfotó (nem kell hozzá engedély)</strong>: Amikor egy saját fotódat választod a zárolási képernyő háttérképének hátteréül, azt a rendszer fotóválasztójában választod ki, és az Alkalmazás csak a kiválasztott fotót kapja meg. Az Alkalmazás ezen az eszközön tárolja a másolatát a háttérkép elkészítéséhez. A fotót soha nem tölti fel, és a Fotó igazítása menüben bármikor lecserélheted vagy eltávolíthatod.</li>
+  <li><strong>Emlékeztetők</strong>: Amikor az Importálás menüben az emlékeztetőid betöltését választod, az Alkalmazás beolvassa a listák nevét, az emlékeztetők szövegét és a teljesítési állapotukat, hogy kiválaszthasd, melyeket másolod át listaként. Az Alkalmazás soha nem módosítja az emlékeztetőidet az Emlékeztetők appban. Az importált listák tárolása és szinkronizálása ugyanúgy történik, mint a többi listáé.</li>
+</ul>
+<p>Ezeket az engedélyeket bármikor kikapcsolhatod az eszközöd Beállítások appjában. Az Alkalmazás többi funkciója továbbra is a megszokott módon működik.</p>
+<h2>Tagság vásárlása</h2>
+<p>A tagságok vásárlását, terhelését, megújítását, lemondását és visszatérítését teljes egészében az Apple intézi az App Store-on keresztül. Mi soha nem kapjuk meg a kártyaadataidat, az Apple-fiókod jelszavát vagy a számlázási címedet. Az Alkalmazás csak az Apple által biztosított vásárlási nyilvántartást olvassa be az eszközödön annak eldöntéséhez, hogy engedélyezze-e a tagsági funkciókat.</p>
+<p>A SoYiMemo a másik alkalmazásunk, és az élethosszig tartó tagság mindkettőben érvényes. Amint az Alkalmazás megerősíti, hogy benne vásároltad meg az élethosszig tartó tagságot, az eszközöd kulcskarikájába ment egy bejegyzést, amely csak a termékazonosítót és a megerősítés dátumát tartalmazza, hogy a SoYiMemo beolvashassa; az Alkalmazás a SoYiMemo által mentett ugyanilyen bejegyzést is beolvassa. Ha az iCloud-kulcskarika be van kapcsolva, az Apple ezt a bejegyzést a többi eszközödre is szinkronizálja. A bejegyzés nem tartalmaz nevet, Apple-fiókot vagy jegyzettartalmat, és mi soha nem kapjuk meg. Ha az élethosszig tartó tagság díját visszatérítik, a bejegyzés törlődik.</p>
+<p>Az árak és a tagsági állapot ellenőrzésekor a rendszer App Store-szolgáltatása kommunikál az Apple-lel, és ezeket az adatokat az Apple a saját adatvédelmi szabályzata szerint kezeli.</p>
+<h2>Visszajelzés</h2>
+<p>A Beállítások › Visszajelzés menüben az általad írt szöveget az Alkalmazás verziószámával és az iOS-verzióddal együtt a rendszer megosztási lapja kapja meg, és te választod ki, melyik appal és kinek küldöd el. Az Alkalmazás soha nem küld automatikusan visszajelzést.</p>
+<h2>Hogyan kezelheted az adataidat</h2>
+<p>Az adataidat közvetlenül az eszközeiden kezelheted.</p>
+<ul>
+  <li><strong>Megtekintés és szerkesztés</strong>: Nyiss meg bármelyik jegyzetet vagy listát az Alkalmazásban.</li>
+  <li><strong>Törlés</strong> – Miután levettél egy jegyzetet, a Levéve fülön tedd az iratmegsemmisítőbe, és ezzel véglegesen törlöd a jegyzetfüzetedből. Az Alkalmazás törlésével a jegyzetfüzet is törlődik az adott eszközről. A widgetek és az Apple Watch a frissülésükig még mutathatják a korábbi tartalmat. Nekünk nincs másolatunk, ezért nem tudjuk helyreállítani számodra.</li>
+  <li><strong>Engedélyek visszavonása</strong>: Kapcsold ki a Fotók vagy az Emlékeztetők engedélyt az eszközöd Beállítások appjában.</li>
+  <li><strong>Exportálás</strong>: Mentsd vagy küldd el a tartalmadat hosszú képként, zárolási képernyős háttérképként vagy a megosztás funkcióval.</li>
+</ul>
+<h2>Kiskorúak</h2>
+<p>Az Alkalmazás nem gyermekek számára készült, és senkinek a személyes adatait nem gyűjti. Kiskorúak csak szülő vagy gondviselő hozzájárulásával vásárolhatnak tagságot.</p>
+<h2>A szabályzat módosítása</h2>
+<p>Ha ez a szabályzat megváltozik, frissítjük az ezen az oldalon szereplő dátumot, és az új változatot az Alkalmazás Adatvédelmi szabályzat oldalán jelenítjük meg. Ha a jövőben bármilyen adatot gyűjtenünk kellene, erről külön tájékoztatunk, és a gyűjtés előtt kikérjük a hozzájárulásodat.</p>
+<h2>Kapcsolat</h2>
+<p>Ha kérdésed, észrevételed vagy panaszod van ezzel a szabályzattal vagy a személyes adataid védelmével kapcsolatban, fordulj hozzánk:</p>
+<ul>
+  <li>Üzemeltető: Wang Yunzhao</li>
+  <li>E-mail: wzony123@gmail.com</li>
+</ul>
+<p>Üzeneted beérkezésétől számított 15&nbsp;munkanapon belül válaszolunk.</p>
+</section>
+<nav><a href="privacy.html">Adatvédelmi szabályzat</a> <a href="terms.html">Tagsági szerződés és Felhasználási feltételek</a> <a href="support.html">Súgó és kapcsolat</a></nav>
+<nav><a href="../privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../en/privacy.html" hreflang="en" lang="en">English</a> <a href="../ja/privacy.html" hreflang="ja" lang="ja">日本語</a> <a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a> <a href="../es/privacy.html" hreflang="es" lang="es">Español</a> <a href="../id/privacy.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="../da/privacy.html" hreflang="da" lang="da">Dansk</a> <a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a> <a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a> <a href="../hr/privacy.html" hreflang="hr" lang="hr">Hrvatski</a> <a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a> <a href="../nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a> <a href="../nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a> <a href="../pl/privacy.html" hreflang="pl" lang="pl">Polski</a> <a href="../pt-BR/privacy.html" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="../ro/privacy.html" hreflang="ro" lang="ro">Română</a> <a href="../sk/privacy.html" hreflang="sk" lang="sk">Slovenčina</a> <a href="../fi/privacy.html" hreflang="fi" lang="fi">Suomi</a> <a href="../sv/privacy.html" hreflang="sv" lang="sv">Svenska</a> <a href="../vi/privacy.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="../tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a> <a href="../cs/privacy.html" hreflang="cs" lang="cs">Čeština</a> <a href="../el/privacy.html" hreflang="el" lang="el">Ελληνικά</a> <a href="../bg/privacy.html" hreflang="bg" lang="bg">Български</a> <a href="../ru/privacy.html" hreflang="ru" lang="ru">Русский</a> <a href="../uk/privacy.html" hreflang="uk" lang="uk">Українська</a> <a href="../ar/privacy.html" hreflang="ar" lang="ar">العربية</a> <a href="../th/privacy.html" hreflang="th" lang="th">ไทย</a></nav>
+</main>
+<footer>Ez az oldal megegyezik a SoYiNote app azonos nevű oldalával.</footer>
+</body>
+</html>
