@@ -40,7 +40,7 @@ nav a { white-space: nowrap; }
 <main>
 <section id="privacy">
 <p>This translation is provided for convenience only. If it differs from the Simplified Chinese version, the Simplified Chinese version prevails.</p>
-<p>Last updated: December 14, 2026 · Effective: December 14, 2026</p>
+<p>Last updated: December 30, 2026 · Effective: December 30, 2026</p>
 <p>SoYiNote (the “App”) is developed and operated by Wang Yunzhao (“we” or “us”). This policy explains how the App handles your information.</p>
 <h2>Summary</h2>
 <p><strong>The App does not collect or upload any of your personal information.</strong> Your notes, lists, and settings are stored on your own devices. We cannot see or access them.</p>
@@ -48,7 +48,7 @@ nav a { white-space: nowrap; }
 <h2>Information We Do Not Collect</h2>
 <p>The App does not collect or upload any of the following information, and does not share it with any third party:</p>
 <ul>
-  <li>The notes, lists, titles, categories, dates, and footer text you write</li>
+  <li>The notes, lists, titles, categories, dates, and footer text you write, and the pictures you put in your notes</li>
   <li>Identity and contact information, such as your name, phone number, email address, and contacts</li>
   <li>Data on your device, such as your location, the photos in your photo library, and the content of your reminders</li>
   <li>Device identifiers, advertising identifiers, and IP addresses</li>
@@ -56,10 +56,10 @@ nav a { white-space: nowrap; }
   <li>Payment information, such as card numbers, your Apple Account password, and your billing address</li>
 </ul>
 <h2>Where Your Data Is Stored</h2>
-<p>The App stores your notebook and a copy of any photo you choose as the background of a Lock Screen wallpaper in its own storage on your iPhone or iPad. The App does not sync your notebook to the cloud or between iPhones or iPads.</p>
+<p>The App stores your notebook (including the pictures in your notes) and a copy of any photo you choose as the background of a Lock Screen wallpaper in its own storage on your iPhone or iPad. The App does not sync your notebook to the cloud or between iPhones or iPads.</p>
 <ul>
   <li><strong>Apple Watch</strong> —&nbsp;If the App is installed on your paired Apple Watch, your iPhone uses the system’s WatchConnectivity framework to send the watch a condensed copy of the wall locally. It includes categories, note text, list items, and reminder status. Your watch caches the last copy it received and sends changes you make on the watch back to your iPhone to be saved. The App does not use a server or iCloud to sync this data.</li>
-  <li><strong>Widgets and Live Activities</strong> —&nbsp;The App saves a condensed copy of the wall in local storage it shares with its extensions (an App Group). Widgets have read-only access to this copy. Notes and lists may appear on your Home Screen, Lock Screen, or Dynamic Island.</li>
+  <li><strong>Widgets and Live Activities</strong> —&nbsp;The App saves a condensed copy of the wall, along with the stickers you make, in local storage it shares with its extensions (an App Group). Widgets and Live Activities can only read this data. Notes, lists, and stickers may appear on your Home Screen, Lock Screen, or Dynamic Island.</li>
   <li><strong>Text and images you share with the App</strong> —&nbsp;The share extension temporarily stores the content you choose in an inbox in that same shared storage. The App reads text in images and identifies codes on your device, then tries to delete the temporary files from the inbox. Files awaiting processing may remain there until you next open the App. Codes the App recognizes may be saved to a list and shown on the Lock Screen or Dynamic Island.</li>
 </ul>
 <p>The App also stores a few settings on your device, such as Dark Mode, your theme, and a local record of your membership status (used to show your membership status when the App Store temporarily cannot be reached). This information also never leaves your device.</p>
@@ -68,7 +68,10 @@ nav a { white-space: nowrap; }
 <p>The App asks for a permission only when you tap the feature that needs it, never at launch:</p>
 <ul>
   <li><strong>Photos (Add Photos Only)</strong>: When you tap Save to Photos, the App saves the long image or Lock Screen wallpaper it generated to your photo library. The App does not ask for permission to read your photo library and cannot browse the photos in it.</li>
-  <li><strong>Background photo (no permission needed)</strong>: When you choose one of your own photos as the background of a Lock Screen wallpaper, you pick it in the system photo picker, and the App receives only the photo you select. The App keeps a copy of it on this device to generate the wallpaper. The photo is never uploaded, and you can change or remove it at any time in Adjust Photo.</li>
+  <li><strong>Camera</strong>: The App asks the first time you tap Take Photo in a note, and uses the camera only to take photos you want to put in the note.</li>
+  <li><strong>Pictures in notes (no permission needed)</strong>: When you choose pictures from your photo library to put in a note, you pick them in the system photo picker, and the App receives only the ones you select. Copies of the pictures are stored together with your notebook and are never uploaded.</li>
+  <li><strong>Background photos and stickers (no permission needed)</strong>: When you choose a photo as the background of a Lock Screen wallpaper, or to make a sticker for a widget, the Lock Screen card, or the Dynamic Island, you pick it in the system photo picker, and the App receives only the photo you select. The App keeps a copy of a background photo on this device to generate the wallpaper. For a sticker, the system lifts the subject out of the photo on your device, and the App keeps only the finished sticker. Background photos and the photos you use to make stickers are never uploaded. You can change or remove a background at any time in Adjust Photo, and a sticker at any time on the Sticker page.</li>
+  <li><strong>Notifications</strong>: The App asks the first time you turn on Notification under Reminder, or the first time you confirm a reminder that uses the Dynamic Island or the Lock Screen card. At the time you choose, or when the Dynamic Island or Lock Screen card is about to reach its display time limit, the system on this device delivers the notification; no server is involved. It shows the note’s title and part of its content, and may appear on your Lock Screen.</li>
   <li><strong>Reminders</strong>: When you choose to load your reminders in Import, the App reads list names, reminder text, and completion status so that you can choose which ones to copy as lists. The App never changes your reminders in the Reminders app. Imported lists are stored and synced like other lists.</li>
 </ul>
 <p>You can turn off these permissions at any time in your device’s Settings app. The App’s other features keep working as usual.</p>
@@ -82,8 +85,8 @@ nav a { white-space: nowrap; }
 <p>You can manage your data directly on your devices.</p>
 <ul>
   <li><strong>View and edit</strong>: Open any note or list in the App.</li>
-  <li><strong>Delete</strong> —&nbsp;After you take a note down, put it in the shredder in Taken Down to delete it permanently from your notebook. Deleting the App removes the notebook from that device. Widgets and Apple Watch may still show earlier content until they refresh. We do not have a copy and cannot recover it for you.</li>
-  <li><strong>Withdraw permissions</strong>: Turn off the Photos or Reminders permission in your device’s Settings app.</li>
+  <li><strong>Delete</strong> —&nbsp;After you take a note down, put it in the shredder in Taken Down to delete it permanently from your notebook. When a picture is no longer used by any note, it is kept on this device for another 30&nbsp;days so that you can undo, and is then deleted when you open the App. Deleting the App removes the notebook from that device. Widgets and Apple Watch may still show earlier content until they refresh. We do not have a copy and cannot recover it for you.</li>
+  <li><strong>Withdraw permissions</strong>: Turn off the Camera, Photos, Reminders, or Notifications permission in your device’s Settings app.</li>
   <li><strong>Export</strong>: Save or send your content as a long image or Lock Screen wallpaper, or with the share feature.</li>
 </ul>
 <h2>Minors</h2>
